@@ -33,6 +33,160 @@ ZONE_MAP = {
     "Lộ trình 2027 (Giá trị tinh thần)": "4. Tài khoản, Quản trị & Lộ trình",
 }
 
+DEFAULT_POSTS = pd.DataFrame([
+    {
+        "id": "P01",
+        "phan_vung": "1. Thông tin & Hoạt động Hội",
+        "chuyen_muc": "Hoạt động Hội",
+        "tieu_de": "Thông báo số 03/TB-HĐY: Hội nghị Tổng kết công tác Hội năm 2026 – triển khai phương hướng, nhiệm vụ năm 2027 và Hội tết YHCT (25/12/2026)",
+        "tom_tat": "UBND Phường Hạnh Thông – Hội Đông Y (ký ngày 14/12/2026, Chủ tịch Nguyễn Đức Lợi): Hội nghị Tổng kết năm 2026 & phương hướng 2027 vào 25/12/2026 (7h00 đón khách, 8h00 vào chương trình) tại 14 Phan Văn Trị, Phường Hạnh Thông, TP.HCM.",
+        "noi_dung": "Căn cứ Biên bản cuộc họp BCH ngày 12/12/2026: Mục 1 (Lễ Tổng kết – khen thưởng: Không thu phí); Mục 2 (Tiệc giao lưu cùng Lãnh đạo Hội Đông y TP.HCM, Đảng ủy, HĐND, UBND, UB.MTTQVN, Trạm Y tế: 500.000đ/hội viên); Mục 3 (Hỗ trợ/tài trợ: tự nguyện, tùy tâm, ghi rõ Mục 2 hay Mục 3 khi CK). Hạn đăng ký hội viên: hết ngày 20/12/2026 qua Nguyễn Đức Lợi (0909142327) hoặc Trần Anh Kiệt (0907031196).",
+        "tac_gia": "TM. BCH – Chủ tịch Nguyễn Đức Lợi",
+        "ngay_dang": "2026-12-14",
+        "trang_thai": "Đã duyệt",
+    },
+    {
+        "id": "P02",
+        "phan_vung": "1. Thông tin & Hoạt động Hội",
+        "chuyen_muc": "Hoạt động Hội",
+        "tieu_de": "Thư mời khách mời / người ngoài Hội dự Lễ Tổng kết 1 năm thành lập Hội & nhận giấy khen KCB giáo viên (25/12/2026)",
+        "tom_tat": "Dành cho khách mời / người ngoài Hội (bạn bè người tham gia chương trình KCB cho đội ngũ giáo viên ngày 14/11 tại Trường THCS Phan Văn Trị). Thời gian 7h30 ngày 25/12/2026 tại Nhà hàng Những Người Bạn, 14Đ Phan Văn Trị, Phường Hạnh Thông.",
+        "noi_dung": "Dự Lễ Tổng kết & nhận giấy khen: không đóng phí. Dự ăn tiệc giao lưu: hỗ trợ tối thiểu 500.000đ/người + tài trợ thêm tùy tâm. Hạn cuối chốt danh sách: 18/12/2026. CK: TECHCOMBANK – TRAN ANH KIET – 19033886524011. Liên hệ: Đào Quang Vượng (0903989196).",
+        "tac_gia": "Đào Quang Vượng (UV BCH, Phó Ban CTXH)",
+        "ngay_dang": "2026-12-16",
+        "trang_thai": "Đã duyệt",
+    },
+    {
+        "id": "P03",
+        "phan_vung": "1. Thông tin & Hoạt động Hội",
+        "chuyen_muc": "Bảo tồn – Phát triển Đông y",
+        "tieu_de": "Kỷ niệm 1 năm thành lập Hội Đông Y Phường Hạnh Thông & định hướng bảo tồn, phát triển Đông y năm 2027",
+        "tom_tat": "Tổng kết 1 năm hoạt động và định hướng bảo tồn, phát triển Đông y năm 2027.",
+        "noi_dung": "Kế thừa, bảo tồn và phát huy các giá trị Y học cổ truyền trên địa bàn Phường Hạnh Thông.",
+        "tac_gia": "Ban Chấp hành Hội",
+        "ngay_dang": "2026-12-16",
+        "trang_thai": "Đã duyệt",
+    },
+    {
+        "id": "P04",
+        "phan_vung": "1. Thông tin & Hoạt động Hội",
+        "chuyen_muc": "Kết hợp Đông – Tây y",
+        "tieu_de": "Kết hợp Đông – Tây y & giao lưu phối hợp chăm sóc sức khỏe tại Phường Hạnh Thông",
+        "tom_tat": "Tăng cường kết nối chuyên môn và phối hợp chăm sóc sức khỏe ban đầu.",
+        "noi_dung": "Phối hợp giữa Đông y và Tây y, đồng thời giao lưu cùng Lãnh đạo, Trạm Y tế và các Hội Đông Y phường bạn.",
+        "tac_gia": "Ban Chuyên môn",
+        "ngay_dang": "2026-12-16",
+        "trang_thai": "Đã duyệt",
+    },
+    {
+        "id": "P05",
+        "phan_vung": "3. Học tập, Nghiên cứu & Trao đổi",
+        "chuyen_muc": "Góc Tri thức nhân sinh",
+        "tieu_de": "Góc Tri thức nhân sinh: Chuyển hóa Tâm – Trí & Sức khỏe toàn diện (WHO) trên nền Đông y",
+        "tom_tat": "Chia sẻ hoặc sưu tầm tiêu biểu về Tâm – Trí, lồng ghép triết lý sống phù hợp đạo lý – tôn giáo – pháp luật, hướng tới sức khỏe toàn diện (WHO) trên nền tảng Đông y giúp khỏe về Thân.",
+        "noi_dung": "Chuyên mục tạo điểm nhấn giá trị nhân văn và dưỡng sinh Thân – Tâm – Trí.",
+        "tac_gia": "Sơn",
+        "ngay_dang": "2026-12-16",
+        "trang_thai": "Đã duyệt",
+    },
+    {
+        "id": "P06",
+        "phan_vung": "3. Học tập, Nghiên cứu & Trao đổi",
+        "chuyen_muc": "Góc Thư giãn",
+        "tieu_de": "Góc Thư giãn: Lạc quan, yêu thương, an vui, bao dung và trân trọng – biết ơn",
+        "tom_tat": "Câu chuyện vui giúp con người sống lạc quan và yêu thương, an vui, bao dung, trân trọng – biết ơn và gắn kết.",
+        "noi_dung": "Không gian chia sẻ câu chuyện nhẹ nhàng, tích cực nuôi dưỡng sự an vui và gắn kết cộng đồng.",
+        "tac_gia": "Sơn",
+        "ngay_dang": "2026-12-16",
+        "trang_thai": "Đã duyệt",
+    },
+])
+
+DEFAULT_PRODUCTS = pd.DataFrame([
+    {
+        "ma_sp": "YHCT-TP-01",
+        "phan_nhom": "Thuốc y học cổ truyền > Thuốc phiến",
+        "ten_san_pham": "Thuốc y học cổ truyền – Thuốc phiến (Danh mục mẫu)",
+        "thanh_phan_cong_dung": "Nhóm Thuốc phiến thuộc chuyên mục Thuốc y học cổ truyền.",
+        "hinh_thuc_cung_cap": "Tra cứu / Tư vấn chuyên môn (Giai đoạn đầu)",
+        "trang_thai": "Đã duyệt",
+    },
+    {
+        "ma_sp": "YHCT-CT-01",
+        "phan_nhom": "Thuốc y học cổ truyền > Thuốc thành phẩm",
+        "ten_san_pham": "Thuốc y học cổ truyền – Thuốc thành phẩm (Danh mục mẫu)",
+        "thanh_phan_cong_dung": "Nhóm Thuốc thành phẩm thuộc chuyên mục Thuốc y học cổ truyền.",
+        "hinh_thuc_cung_cap": "Tra cứu / Tư vấn chuyên môn (Giai đoạn đầu)",
+        "trang_thai": "Đã duyệt",
+    },
+    {
+        "ma_sp": "YHCT-BVSK-01",
+        "phan_nhom": "Thực phẩm bảo vệ sức khỏe",
+        "ten_san_pham": "Thực phẩm bảo vệ sức khỏe (Danh mục bổ sung)",
+        "thanh_phan_cong_dung": "Nhóm Thực phẩm bảo vệ sức khỏe theo đề xuất bổ sung của nhóm.",
+        "hinh_thuc_cung_cap": "Danh mục bổ sung (Mở giỏ hàng sau online.gov.vn)",
+        "trang_thai": "Đã duyệt",
+    },
+])
+
+DEFAULT_EVENTS = pd.DataFrame([
+    {
+        "ma_muc": "SK-2026-12-25-HOIVIEN",
+        "doi_tuong": "Hội viên Hội Đông Y Phường Hạnh Thông",
+        "tieu_de": "Hội nghị Tổng kết công tác Hội năm 2026 – triển khai phương hướng, nhiệm vụ năm 2027 và Hội tết YHCT (TB số 03/TB-HĐY)",
+        "thoi_gian": "Ngày 25/12/2026 (7h00 đón khách, 8h00 vào chương trình)",
+        "dia_diem": "14 Phan Văn Trị, Phường Hạnh Thông, TP.HCM",
+        "muc_phi_ho_tro": "Mục 1: Không thu phí | Mục 2 (Tiệc giao lưu): 500.000đ/hội viên | Mục 3 (Hỗ trợ/tài trợ): Tự nguyện, tùy tâm",
+        "han_dang_ky": "Hết ngày 20/12/2026",
+        "dau_moi_lien_he": "Nguyễn Đức Lợi (0909142327) hoặc Trần Anh Kiệt (0907031196)",
+        "thong_tin_ck": "Chuyển khoản ghi rõ Mục 2 hay Mục 3 (TB số 03/TB-HĐY ngày 14/12/2026)",
+    },
+    {
+        "ma_muc": "SK-2026-12-25-KHACHMOI",
+        "doi_tuong": "Khách mời / Người ngoài Hội (bạn bè người tham gia KCB cho giáo viên ngày 14/11 tại THCS Phan Văn Trị)",
+        "tieu_de": "Kỷ niệm tròn 1 năm thành lập Hội Đông Y Phường Hạnh Thông – Tổng kết 2026, Phương hướng 2027 & Nhận giấy khen KCB giáo viên (14/11)",
+        "thoi_gian": "7h30 ngày 25/12/2026",
+        "dia_diem": "Nhà Hàng Những Người Bạn, 14Đ Phan Văn Trị, Phường Hạnh Thông (Gò Vấp cũ)",
+        "muc_phi_ho_tro": "Dự Lễ Tổng kết & nhận giấy khen: Không đóng phí | Dự ăn tiệc giao lưu: Tối thiểu 500.000đ/người + tài trợ thêm tùy tâm",
+        "han_dang_ky": "Hạn cuối chốt danh sách: Ngày 18/12/2026",
+        "dau_moi_lien_he": "Đào Quang Vượng – UV BCH, Phó Ban CTXH – Lương Y, Võ sư, Trọng Tài Quốc Gia (SĐT: 0903989196)",
+        "thong_tin_ck": "TECHCOMBANK – TRAN ANH KIET – 19033886524011",
+    },
+])
+
+DEFAULT_VAN_NGHE = {
+    "id": "hat-mung-hoi-dong-y-hanh-thong",
+    "phan_vung": "3. Học tập, Nghiên cứu & Trao đổi",
+    "chuyen_muc": "Góc Thư giãn",
+    "tieu_de": "HÁT MỪNG HỘI ĐÔNG Y PHƯỜNG HẠNH THÔNG",
+    "mo_ta_su_kien": (
+        "Bản nhạc không lời cho anh chị em hội viên chúng ta tập hát theo "
+        "để ngày kỷ niệm 1 năm chúng ta cùng lên hát tập thể góp thêm cho tiết mục văn nghệ."
+    ),
+    "tac_gia": {"nhac": "Xuân Chánh", "loi": "Lương Y - Võ Thanh Tâm"},
+    "thong_tin_nhac_ly": {"nhip": "4/4", "giong": "Fa trưởng / Rê thứ (1 dấu giáng)"},
+    "tai_nguyen": {
+        "file_ban_nhac_pdf": "docs/HAT_MUNG_HOI_DONG_Y.pdf",
+        "file_beat_khong_loi": "assets/audio/hat_mung_hoi_dong_y_beat.mp3",
+    },
+    "loi_bai_hat": [
+        "Anh em ta là những người thầy thuốc Đông Y Việt Nam.",
+        "Từ khắp nơi nơi cùng về đây chung một tấm lòng.",
+        "Bắt mạch kê toa dùng thuốc Đông Y chữa lành tận gốc.",
+        "Cây thuốc quanh ta, vật lý trị liệu, châm cứu bấm huyệt.",
+        "Ta ca vang. Ta ca vang.",
+        "Mừng hội Đông Y Phường mới Hạnh Thông.",
+        "Hương trầm. Hoa thơm cung kính dâng lên.",
+        "Y Tổ Hải Thượng Lãn Ông Y Pháp truyền trao",
+        "Cùng thiền sư Tuệ Tĩnh. Kho tàng lưu truyền. Thần Dược Đông Y.",
+        "Anh em ta là những người thầy thuốc Đông Y Việt Nam.",
+        "Lương tâm thầy thuốc. Y đức phụng hành.",
+        "Vọng Văn Vấn Thiết trạng thái quân bình.",
+        "Hàn Nhiệt Hư Thực Bát Cương Bát Pháp",
+        "Luận cân bằng Âm Dương...",
+    ],
+}
+
 st.markdown(
     """
     <style>
@@ -174,18 +328,22 @@ st.markdown(
 
 
 @st.cache_data(ttl=60)
-def load_csv(path: Path) -> pd.DataFrame:
+def load_csv(path: Path, fallback: pd.DataFrame) -> pd.DataFrame:
     if path.exists():
-        return pd.read_csv(path, dtype=str).fillna("")
-    return pd.DataFrame()
+        df = pd.read_csv(path, dtype=str).fillna("")
+        if not df.empty:
+            return df
+    return fallback.copy()
 
 
 @st.cache_data(ttl=60)
-def load_json(path: Path) -> dict:
+def load_json(path: Path, fallback: dict) -> dict:
     if path.exists():
         with open(path, "r", encoding="utf-8") as f:
-            return json.load(f)
-    return {}
+            data = json.load(f)
+            if isinstance(data, dict) and data:
+                return data
+    return fallback
 
 
 def check_credentials(username: str, password: str) -> str | None:
@@ -217,11 +375,11 @@ if "auth_user" not in st.session_state:
 if "temp_registrations" not in st.session_state:
     st.session_state.temp_registrations = []
 
-posts_df = load_csv(POSTS_CSV)
-products_df = load_csv(PRODUCTS_CSV)
-events_df = load_csv(EVENTS_CSV)
-reg_log_df = load_csv(REG_LOG_CSV)
-van_nghe_data = load_json(VAN_NGHE_JSON)
+posts_df = load_csv(POSTS_CSV, DEFAULT_POSTS)
+products_df = load_csv(PRODUCTS_CSV, DEFAULT_PRODUCTS)
+events_df = load_csv(EVENTS_CSV, DEFAULT_EVENTS)
+reg_log_df = load_csv(REG_LOG_CSV, pd.DataFrame())
+van_nghe_data = load_json(VAN_NGHE_JSON, DEFAULT_VAN_NGHE)
 
 if not posts_df.empty and "chuyen_muc" in posts_df.columns:
     posts_df["phan_vung"] = posts_df["chuyen_muc"].map(
@@ -229,8 +387,8 @@ if not posts_df.empty and "chuyen_muc" in posts_df.columns:
     )
 
 with st.sidebar:
-    st.markdown("### 🌿 HỘI ĐÔNG Y
-**PHƯỜNG HẠNH THÔNG**")
+    st.markdown("### 🌿 HỘI ĐÔNG Y")
+    st.markdown("**PHƯỜNG HẠNH THÔNG**")
     st.caption("UBND Phường Hạnh Thông • Hội Đông Y TP.HCM")
     st.divider()
 
