@@ -1,0 +1,35 @@
+{
+  "id": "hat-mung-hoi-dong-y-hanh-thong",
+  "phan_vung": "3. Học tập, Nghiên cứu & Trao đổi",
+  "chuyen_muc": "Góc Thư giãn",
+  "tieu_de": "HÁT MỪNG HỘI ĐÔNG Y PHƯỜNG HẠNH THÔNG",
+  "mo_ta_su_kien": "Bản nhạc không lời cho anh chị em hội viên chúng ta tập hát theo để ngày kỷ niệm 1 năm chúng ta cùng lên hát tập thể góp thêm cho tiết mục văn nghệ.",
+  "tac_gia": {
+    "nhac": "Xuân Chánh",
+    "loi": "Lương Y - Võ Thanh Tâm"
+  },
+  "thong_tin_nhac_ly": {
+    "nhip": "4/4",
+    "giong": "Fa trưởng / Rê thứ (1 dấu giáng)"
+  },
+  "tai_nguyen": {
+    "file_ban_nhac_pdf": "docs/HAT_MUNG_HOI_DONG_Y.pdf",
+    "file_beat_khong_loi": "assets/audio/hat_mung_hoi_dong_y_beat.mp3"
+  },
+  "loi_bai_hat": [
+    "Anh em ta là những người thầy thuốc Đông Y Việt Nam.",
+    "Từ khắp nơi nơi cùng về đây chung một tấm lòng.",
+    "Bắt mạch kê toa dùng thuốc Đông Y chữa lành tận gốc.",
+    "Cây thuốc quanh ta, vật lý trị liệu, châm cứu bấm huyệt.",
+    "Ta ca vang. Ta ca vang.",
+    "Mừng hội Đông Y Phường mới Hạnh Thông.",
+    "Hương trầm. Hoa thơm cung kính dâng lên.",
+    "Y Tổ Hải Thượng Lãn Ông Y Pháp truyền trao",
+    "Cùng thiền sư Tuệ Tĩnh. Kho tàng lưu truyền. Thần Dược Đông Y.",
+    "Anh em ta là những người thầy thuốc Đông Y Việt Nam.",
+    "Lương tâm thầy thuốc. Y đức phụng hành.",
+    "Vọng Văn Vấn Thiết trạng thái quân bình.",
+    "Hàn Nhiệt Hư Thực Bát Cương Bát Pháp",
+    "Luận cân bằng Âm Dương..."
+  ]
+}
